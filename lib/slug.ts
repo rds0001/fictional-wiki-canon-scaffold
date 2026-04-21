@@ -1,0 +1,20 @@
+import slugify from "slugify";
+
+export function normalizeSlug(input: unknown) {
+  const value = typeof input === "string" ? input : "";
+
+  return slugify(value, {
+    lower: true,
+    strict: true,
+    trim: true,
+    locale: "de"
+  });
+}
+
+export function titleFromSlug(slug: string) {
+  return slug
+    .split("-")
+    .filter(Boolean)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(" ");
+}

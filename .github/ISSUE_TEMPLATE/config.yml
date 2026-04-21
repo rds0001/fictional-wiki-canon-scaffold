@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Repository archived
+    url: https://github.com/
+    about: This scaffold is released for forking. Please open issues in your own maintained fork.
